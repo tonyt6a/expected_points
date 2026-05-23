@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+
+# Generated outputs and local data are intentionally omitted from the public repo.
+output*/
+results/
+response_data/
+data/
+submission/
+notebooks/
+*.csv
+*.json
+*.zip
+*.7z
+
+!examples/*.csv
+!examples/*.json

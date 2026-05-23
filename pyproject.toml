@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expected-points"
+version = "0.1.0"
+description = "Creation, finishing, and context adjustments for NBA expected-points possession models."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-learn",
+]
+
+[project.scripts]
+expected-points-adjust = "expected_points.run_adjustments:main"
+
+[tool.setuptools.packages.find]
+include = ["expected_points*"]
